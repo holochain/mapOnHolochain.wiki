@@ -11,5 +11,5 @@
     * update the file
     * push the new version to github
 
-* It will take about five minutes for the service that mapOnHolochain uses to read the svg from the github repo.
-  * mapOnHolochain only reads from the master branch at the moment
+* In order to serve `discussionSurface.svg` directly from github, mapOnHolochain uses the "rawgit.com" webservice.
+  * It takes about five minutes rawgit.com to update its cached version of an updated file
